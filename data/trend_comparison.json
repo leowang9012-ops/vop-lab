@@ -2,74 +2,74 @@
   "period1": {
     "label": "早期数据",
     "dateRange": "",
-    "totalFeedback": 39872,
+    "totalFeedback": 40316,
     "avgScore": 27.6,
-    "positiveRate": 23,
-    "negativeRate": 60,
+    "positiveRate": 24,
+    "negativeRate": 59,
     "categoryDistribution": {
-      "综合体验": 18799,
-      "游戏平衡": 15538,
-      "操作手感": 2369,
-      "玩法设计": 1331,
-      "性能问题": 1136,
-      "美术表现": 443,
+      "综合体验": 19035,
+      "游戏平衡": 15693,
+      "操作手感": 2389,
+      "玩法设计": 1357,
+      "性能问题": 1139,
+      "美术表现": 447,
       "战斗体验": 125,
       "整体体验": 124,
       "设备兼容": 7
     },
     "sentimentDistribution": {
-      "positive": 23,
+      "positive": 24,
       "neutral": 17,
-      "negative": 60
+      "negative": 59
     },
     "topKeywords": [
       {
         "keyword": "氪金",
-        "count": 12986
+        "count": 13106
       },
       {
         "keyword": "匹配",
-        "count": 7373
+        "count": 7458
       },
       {
         "keyword": "画面",
-        "count": 6235
+        "count": 6294
       },
       {
         "keyword": "充值",
-        "count": 4134
+        "count": 4186
       },
       {
         "keyword": "平衡",
-        "count": 3894
+        "count": 3944
       },
       {
         "keyword": "技能",
-        "count": 3549
+        "count": 3575
       },
       {
         "keyword": "操作",
-        "count": 3049
+        "count": 3068
       },
       {
         "keyword": "手感",
-        "count": 2866
+        "count": 2896
       },
       {
         "keyword": "天赋",
-        "count": 2006
+        "count": 2035
       },
       {
         "keyword": "网络",
-        "count": 1786
+        "count": 1797
       },
       {
         "keyword": "职业",
-        "count": 1262
+        "count": 1269
       },
       {
         "keyword": "卡顿",
-        "count": 1136
+        "count": 1139
       },
       {
         "keyword": "安卓手机",
@@ -87,12 +87,12 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 13975,
+        "count": 14149,
         "severity": "critical"
       },
       {
         "issue": "游戏平衡",
-        "count": 8004,
+        "count": 8056,
         "severity": "critical"
       },
       {
@@ -107,7 +107,7 @@
       },
       {
         "issue": "美术表现",
-        "count": 352,
+        "count": 356,
         "severity": "medium"
       },
       {
@@ -130,17 +130,17 @@
   "period2": {
     "label": "近期数据",
     "dateRange": "",
-    "totalFeedback": 39872,
-    "avgScore": 35.7,
+    "totalFeedback": 40316,
+    "avgScore": 36,
     "positiveRate": 21,
     "negativeRate": 50,
     "categoryDistribution": {
-      "综合体验": 17861,
-      "游戏平衡": 14238,
-      "操作手感": 2844,
-      "玩法设计": 2309,
-      "性能问题": 1611,
-      "美术表现": 1007,
+      "综合体验": 17882,
+      "游戏平衡": 14461,
+      "操作手感": 2906,
+      "玩法设计": 2352,
+      "性能问题": 1664,
+      "美术表现": 1049,
       "音频体验": 2
     },
     "sentimentDistribution": {
@@ -151,94 +151,94 @@
     "topKeywords": [
       {
         "keyword": "氪金",
-        "count": 10462
+        "count": 10580
       },
       {
         "keyword": "匹配",
-        "count": 7361
+        "count": 7426
       },
       {
         "keyword": "技能",
-        "count": 5821
+        "count": 6007
       },
       {
         "keyword": "平衡",
-        "count": 5634
+        "count": 5765
       },
       {
         "keyword": "画面",
-        "count": 4683
+        "count": 4669
       },
       {
         "keyword": "操作",
-        "count": 3794
+        "count": 3880
       },
       {
         "keyword": "手感",
-        "count": 3626
+        "count": 3707
       },
       {
         "keyword": "充值",
-        "count": 3342
+        "count": 3339
       },
       {
         "keyword": "天赋",
-        "count": 2812
+        "count": 2872
       },
       {
         "keyword": "职业",
-        "count": 2182
+        "count": 2259
       },
       {
         "keyword": "网络",
-        "count": 1888
+        "count": 1904
       },
       {
         "keyword": "卡顿",
-        "count": 1175
+        "count": 1202
       },
       {
         "keyword": "玩法",
-        "count": 574
+        "count": 608
       },
       {
         "keyword": "延迟",
-        "count": 487
+        "count": 511
       },
       {
         "keyword": "界面",
-        "count": 294
+        "count": 314
       }
     ],
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 12049,
+        "count": 11994,
         "severity": "critical"
       },
       {
         "issue": "游戏平衡",
-        "count": 6060,
+        "count": 6144,
         "severity": "critical"
       },
       {
         "issue": "美术表现",
-        "count": 663,
+        "count": 685,
         "severity": "medium"
       },
       {
         "issue": "操作手感",
-        "count": 456,
+        "count": 475,
         "severity": "medium"
       },
       {
         "issue": "玩法设计",
-        "count": 383,
+        "count": 400,
         "severity": "medium"
       },
       {
         "issue": "性能问题",
-        "count": 304,
+        "count": 328,
         "severity": "medium"
       }
     ]
