@@ -2,16 +2,16 @@
   "period1": {
     "label": "早期数据",
     "dateRange": "",
-    "totalFeedback": 41016,
+    "totalFeedback": 41065,
     "avgScore": 27.7,
     "positiveRate": 24,
     "negativeRate": 59,
     "categoryDistribution": {
-      "综合体验": 19369,
-      "游戏平衡": 15949,
-      "操作手感": 2418,
-      "玩法设计": 1406,
-      "性能问题": 1165,
+      "综合体验": 19392,
+      "游戏平衡": 15965,
+      "操作手感": 2421,
+      "玩法设计": 1410,
+      "性能问题": 1168,
       "美术表现": 453,
       "战斗体验": 125,
       "整体体验": 124,
@@ -25,51 +25,51 @@
     "topKeywords": [
       {
         "keyword": "氪金",
-        "count": 13302
+        "count": 13315
       },
       {
         "keyword": "匹配",
-        "count": 7591
+        "count": 7598
       },
       {
         "keyword": "画面",
-        "count": 6420
+        "count": 6429
       },
       {
         "keyword": "充值",
-        "count": 4280
+        "count": 4286
       },
       {
         "keyword": "平衡",
-        "count": 4017
+        "count": 4021
       },
       {
         "keyword": "技能",
-        "count": 3624
+        "count": 3628
       },
       {
         "keyword": "操作",
-        "count": 3117
+        "count": 3123
       },
       {
         "keyword": "手感",
-        "count": 2949
+        "count": 2952
       },
       {
         "keyword": "天赋",
-        "count": 2069
+        "count": 2070
       },
       {
         "keyword": "网络",
-        "count": 1835
+        "count": 1838
       },
       {
         "keyword": "职业",
-        "count": 1298
+        "count": 1301
       },
       {
         "keyword": "卡顿",
-        "count": 1165
+        "count": 1168
       },
       {
         "keyword": "安卓手机",
@@ -87,12 +87,12 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 14400,
+        "count": 14418,
         "severity": "critical"
       },
       {
         "issue": "游戏平衡",
-        "count": 8150,
+        "count": 8155,
         "severity": "critical"
       },
       {
@@ -130,17 +130,17 @@
   "period2": {
     "label": "近期数据",
     "dateRange": "",
-    "totalFeedback": 41017,
-    "avgScore": 36.2,
+    "totalFeedback": 41066,
+    "avgScore": 36.1,
     "positiveRate": 21,
     "negativeRate": 49,
     "categoryDistribution": {
-      "综合体验": 17978,
-      "游戏平衡": 14787,
-      "操作手感": 3008,
-      "玩法设计": 2408,
-      "性能问题": 1719,
-      "美术表现": 1115,
+      "综合体验": 18049,
+      "游戏平衡": 14773,
+      "操作手感": 3005,
+      "玩法设计": 2404,
+      "性能问题": 1716,
+      "美术表现": 1117,
       "音频体验": 2
     },
     "sentimentDistribution": {
@@ -151,51 +151,51 @@
     "topKeywords": [
       {
         "keyword": "氪金",
-        "count": 10754
+        "count": 10741
       },
       {
         "keyword": "匹配",
-        "count": 7521
+        "count": 7520
       },
       {
         "keyword": "技能",
-        "count": 6293
+        "count": 6291
       },
       {
         "keyword": "平衡",
-        "count": 5969
+        "count": 5967
       },
       {
         "keyword": "画面",
-        "count": 4614
+        "count": 4607
       },
       {
         "keyword": "操作",
-        "count": 3999
+        "count": 3993
       },
       {
         "keyword": "手感",
-        "count": 3822
+        "count": 3819
       },
       {
         "keyword": "充值",
-        "count": 3318
+        "count": 3312
       },
       {
         "keyword": "天赋",
-        "count": 2977
+        "count": 2976
       },
       {
         "keyword": "职业",
-        "count": 2358
+        "count": 2355
       },
       {
         "keyword": "网络",
-        "count": 1909
+        "count": 1910
       },
       {
         "keyword": "卡顿",
-        "count": 1221
+        "count": 1218
       },
       {
         "keyword": "玩法",
@@ -213,17 +213,17 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 11957,
+        "count": 12021,
         "severity": "critical"
       },
       {
         "issue": "游戏平衡",
-        "count": 6277,
+        "count": 6274,
         "severity": "critical"
       },
       {
         "issue": "美术表现",
-        "count": 713,
+        "count": 715,
         "severity": "medium"
       },
       {
