@@ -2,16 +2,16 @@
   "period1": {
     "label": "早期数据",
     "dateRange": "",
-    "totalFeedback": 41384,
+    "totalFeedback": 41408,
     "avgScore": 27.8,
     "positiveRate": 24,
     "negativeRate": 59,
     "categoryDistribution": {
-      "综合体验": 19537,
-      "游戏平衡": 16088,
-      "操作手感": 2430,
-      "玩法设计": 1435,
-      "性能问题": 1182,
+      "综合体验": 19541,
+      "游戏平衡": 16102,
+      "操作手感": 2431,
+      "玩法设计": 1439,
+      "性能问题": 1183,
       "美术表现": 456,
       "战斗体验": 125,
       "整体体验": 124,
@@ -25,51 +25,51 @@
     "topKeywords": [
       {
         "keyword": "氪金",
-        "count": 13411
+        "count": 13422
       },
       {
         "keyword": "匹配",
-        "count": 7657
+        "count": 7663
       },
       {
         "keyword": "画面",
-        "count": 6488
+        "count": 6495
       },
       {
         "keyword": "充值",
-        "count": 4329
+        "count": 4334
       },
       {
         "keyword": "平衡",
-        "count": 4052
+        "count": 4056
       },
       {
         "keyword": "技能",
-        "count": 3653
+        "count": 3657
       },
       {
         "keyword": "操作",
-        "count": 3143
+        "count": 3145
       },
       {
         "keyword": "手感",
-        "count": 2976
+        "count": 2979
       },
       {
         "keyword": "天赋",
-        "count": 2085
+        "count": 2086
       },
       {
         "keyword": "网络",
-        "count": 1858
+        "count": 1859
       },
       {
         "keyword": "职业",
-        "count": 1316
+        "count": 1317
       },
       {
         "keyword": "卡顿",
-        "count": 1182
+        "count": 1183
       },
       {
         "keyword": "安卓手机",
@@ -87,12 +87,12 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 14525,
+        "count": 14527,
         "severity": "critical"
       },
       {
         "issue": "游戏平衡",
-        "count": 8204,
+        "count": 8209,
         "severity": "critical"
       },
       {
@@ -102,7 +102,7 @@
       },
       {
         "issue": "玩法设计",
-        "count": 397,
+        "count": 398,
         "severity": "medium"
       },
       {
@@ -130,16 +130,16 @@
   "period2": {
     "label": "近期数据",
     "dateRange": "",
-    "totalFeedback": 41384,
+    "totalFeedback": 41409,
     "avgScore": 35.6,
     "positiveRate": 21,
     "negativeRate": 50,
     "categoryDistribution": {
-      "综合体验": 18517,
-      "游戏平衡": 14663,
-      "操作手感": 2996,
-      "玩法设计": 2379,
-      "性能问题": 1702,
+      "综合体验": 18561,
+      "游戏平衡": 14650,
+      "操作手感": 2995,
+      "玩法设计": 2375,
+      "性能问题": 1701,
       "美术表现": 1125,
       "音频体验": 2
     },
@@ -151,51 +151,51 @@
     "topKeywords": [
       {
         "keyword": "氪金",
-        "count": 10645
+        "count": 10634
       },
       {
         "keyword": "匹配",
-        "count": 7498
+        "count": 7494
       },
       {
         "keyword": "技能",
-        "count": 6279
+        "count": 6276
       },
       {
         "keyword": "平衡",
-        "count": 5949
+        "count": 5946
       },
       {
         "keyword": "画面",
-        "count": 4559
+        "count": 4552
       },
       {
         "keyword": "操作",
-        "count": 3973
+        "count": 3971
       },
       {
         "keyword": "手感",
-        "count": 3795
+        "count": 3792
       },
       {
         "keyword": "充值",
-        "count": 3269
+        "count": 3264
       },
       {
         "keyword": "天赋",
-        "count": 2961
+        "count": 2960
       },
       {
         "keyword": "职业",
-        "count": 2340
+        "count": 2339
       },
       {
         "keyword": "网络",
-        "count": 1916
+        "count": 1917
       },
       {
         "keyword": "卡顿",
-        "count": 1204
+        "count": 1203
       },
       {
         "keyword": "玩法",
@@ -213,12 +213,12 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 12449,
+        "count": 12489,
         "severity": "critical"
       },
       {
         "issue": "游戏平衡",
-        "count": 6238,
+        "count": 6234,
         "severity": "critical"
       },
       {
@@ -233,7 +233,7 @@
       },
       {
         "issue": "玩法设计",
-        "count": 427,
+        "count": 426,
         "severity": "medium"
       },
       {
