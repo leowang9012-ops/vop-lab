@@ -2,17 +2,17 @@
   "period1": {
     "label": "早期数据",
     "dateRange": "",
-    "totalFeedback": 41531,
+    "totalFeedback": 41555,
     "avgScore": 27.8,
     "positiveRate": 24,
     "negativeRate": 59,
     "categoryDistribution": {
-      "综合体验": 19616,
-      "游戏平衡": 16134,
-      "操作手感": 2432,
+      "综合体验": 19637,
+      "游戏平衡": 16135,
+      "操作手感": 2433,
       "玩法设计": 1447,
       "性能问题": 1189,
-      "美术表现": 457,
+      "美术表现": 458,
       "战斗体验": 125,
       "整体体验": 124,
       "设备兼容": 7
@@ -29,11 +29,11 @@
       },
       {
         "keyword": "匹配",
-        "count": 7680
+        "count": 7682
       },
       {
         "keyword": "画面",
-        "count": 6514
+        "count": 6515
       },
       {
         "keyword": "充值",
@@ -41,7 +41,7 @@
       },
       {
         "keyword": "平衡",
-        "count": 4065
+        "count": 4066
       },
       {
         "keyword": "技能",
@@ -53,7 +53,7 @@
       },
       {
         "keyword": "手感",
-        "count": 2986
+        "count": 2987
       },
       {
         "keyword": "天赋",
@@ -61,7 +61,7 @@
       },
       {
         "keyword": "网络",
-        "count": 1867
+        "count": 1869
       },
       {
         "keyword": "职业",
@@ -87,12 +87,12 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 14588,
+        "count": 14605,
         "severity": "critical"
       },
       {
         "issue": "游戏平衡",
-        "count": 8221,
+        "count": 8222,
         "severity": "critical"
       },
       {
@@ -107,7 +107,7 @@
       },
       {
         "issue": "美术表现",
-        "count": 366,
+        "count": 367,
         "severity": "medium"
       },
       {
@@ -130,17 +130,17 @@
   "period2": {
     "label": "近期数据",
     "dateRange": "",
-    "totalFeedback": 41531,
+    "totalFeedback": 41556,
     "avgScore": 35.4,
     "positiveRate": 20,
     "negativeRate": 50,
     "categoryDistribution": {
-      "综合体验": 18726,
+      "综合体验": 18753,
       "游戏平衡": 14623,
-      "操作手感": 2994,
+      "操作手感": 2993,
       "玩法设计": 2367,
       "性能问题": 1695,
-      "美术表现": 1124,
+      "美术表现": 1123,
       "音频体验": 2
     },
     "sentimentDistribution": {
@@ -159,7 +159,7 @@
       },
       {
         "keyword": "技能",
-        "count": 6273
+        "count": 6274
       },
       {
         "keyword": "平衡",
@@ -167,7 +167,7 @@
       },
       {
         "keyword": "画面",
-        "count": 4533
+        "count": 4532
       },
       {
         "keyword": "操作",
@@ -175,7 +175,7 @@
       },
       {
         "keyword": "手感",
-        "count": 3785
+        "count": 3784
       },
       {
         "keyword": "充值",
@@ -213,7 +213,7 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 12638,
+        "count": 12663,
         "severity": "critical"
       },
       {
@@ -223,7 +223,7 @@
       },
       {
         "issue": "美术表现",
-        "count": 722,
+        "count": 721,
         "severity": "medium"
       },
       {
