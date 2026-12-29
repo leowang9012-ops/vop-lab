@@ -2,17 +2,17 @@
   "period1": {
     "label": "早期数据",
     "dateRange": "",
-    "totalFeedback": 41898,
+    "totalFeedback": 41923,
     "avgScore": 27.8,
     "positiveRate": 24,
     "negativeRate": 59,
     "categoryDistribution": {
-      "综合体验": 19831,
-      "游戏平衡": 16230,
+      "综合体验": 19854,
+      "游戏平衡": 16231,
       "操作手感": 2436,
       "玩法设计": 1475,
       "性能问题": 1209,
-      "美术表现": 461,
+      "美术表现": 462,
       "战斗体验": 125,
       "整体体验": 124,
       "设备兼容": 7
@@ -29,11 +29,11 @@
       },
       {
         "keyword": "匹配",
-        "count": 7732
+        "count": 7734
       },
       {
         "keyword": "画面",
-        "count": 6578
+        "count": 6579
       },
       {
         "keyword": "充值",
@@ -41,7 +41,7 @@
       },
       {
         "keyword": "平衡",
-        "count": 4093
+        "count": 4094
       },
       {
         "keyword": "技能",
@@ -61,7 +61,7 @@
       },
       {
         "keyword": "网络",
-        "count": 1895
+        "count": 1897
       },
       {
         "keyword": "职业",
@@ -87,12 +87,12 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 14755,
+        "count": 14776,
         "severity": "critical"
       },
       {
         "issue": "游戏平衡",
-        "count": 8246,
+        "count": 8247,
         "severity": "critical"
       },
       {
@@ -107,7 +107,7 @@
       },
       {
         "issue": "美术表现",
-        "count": 370,
+        "count": 371,
         "severity": "medium"
       },
       {
@@ -130,17 +130,17 @@
   "period2": {
     "label": "近期数据",
     "dateRange": "",
-    "totalFeedback": 41899,
+    "totalFeedback": 41923,
     "avgScore": 34.8,
     "positiveRate": 20,
     "negativeRate": 51,
     "categoryDistribution": {
-      "综合体验": 19231,
+      "综合体验": 19256,
       "游戏平衡": 14542,
       "操作手感": 2990,
       "玩法设计": 2339,
       "性能问题": 1675,
-      "美术表现": 1120,
+      "美术表现": 1119,
       "音频体验": 2
     },
     "sentimentDistribution": {
@@ -159,7 +159,7 @@
       },
       {
         "keyword": "技能",
-        "count": 6260
+        "count": 6261
       },
       {
         "keyword": "平衡",
@@ -167,7 +167,7 @@
       },
       {
         "keyword": "画面",
-        "count": 4469
+        "count": 4468
       },
       {
         "keyword": "操作",
@@ -213,7 +213,7 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 13101,
+        "count": 13122,
         "severity": "critical"
       },
       {
@@ -223,7 +223,7 @@
       },
       {
         "issue": "美术表现",
-        "count": 718,
+        "count": 717,
         "severity": "medium"
       },
       {
