@@ -2,16 +2,16 @@
   "period1": {
     "label": "早期数据",
     "dateRange": "",
-    "totalFeedback": 41947,
+    "totalFeedback": 41972,
     "avgScore": 27.8,
     "positiveRate": 24,
     "negativeRate": 59,
     "categoryDistribution": {
-      "综合体验": 19870,
-      "游戏平衡": 16236,
+      "综合体验": 19876,
+      "游戏平衡": 16250,
       "操作手感": 2437,
-      "玩法设计": 1476,
-      "性能问题": 1210,
+      "玩法设计": 1479,
+      "性能问题": 1212,
       "美术表现": 462,
       "战斗体验": 125,
       "整体体验": 124,
@@ -25,51 +25,51 @@
     "topKeywords": [
       {
         "keyword": "氪金",
-        "count": 13522
+        "count": 13533
       },
       {
         "keyword": "匹配",
-        "count": 7736
+        "count": 7743
       },
       {
         "keyword": "画面",
-        "count": 6582
+        "count": 6590
       },
       {
         "keyword": "充值",
-        "count": 4388
+        "count": 4394
       },
       {
         "keyword": "平衡",
-        "count": 4095
+        "count": 4099
       },
       {
         "keyword": "技能",
-        "count": 3694
+        "count": 3697
       },
       {
         "keyword": "操作",
-        "count": 3172
+        "count": 3174
       },
       {
         "keyword": "手感",
-        "count": 3012
+        "count": 3015
       },
       {
         "keyword": "天赋",
-        "count": 2104
+        "count": 2106
       },
       {
         "keyword": "网络",
-        "count": 1898
+        "count": 1900
       },
       {
         "keyword": "职业",
-        "count": 1350
+        "count": 1352
       },
       {
         "keyword": "卡顿",
-        "count": 1210
+        "count": 1212
       },
       {
         "keyword": "安卓手机",
@@ -87,12 +87,12 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 14786,
+        "count": 14790,
         "severity": "critical"
       },
       {
         "issue": "游戏平衡",
-        "count": 8249,
+        "count": 8255,
         "severity": "critical"
       },
       {
@@ -130,16 +130,16 @@
   "period2": {
     "label": "近期数据",
     "dateRange": "",
-    "totalFeedback": 41948,
-    "avgScore": 34.8,
+    "totalFeedback": 41972,
+    "avgScore": 34.7,
     "positiveRate": 20,
     "negativeRate": 51,
     "categoryDistribution": {
-      "综合体验": 19288,
-      "游戏平衡": 14538,
+      "综合体验": 19330,
+      "游戏平衡": 14525,
       "操作手感": 2989,
-      "玩法设计": 2338,
-      "性能问题": 1674,
+      "玩法设计": 2335,
+      "性能问题": 1672,
       "美术表现": 1119,
       "音频体验": 2
     },
@@ -151,43 +151,43 @@
     "topKeywords": [
       {
         "keyword": "氪金",
-        "count": 10534
+        "count": 10523
       },
       {
         "keyword": "匹配",
-        "count": 7465
+        "count": 7460
       },
       {
         "keyword": "技能",
-        "count": 6261
+        "count": 6259
       },
       {
         "keyword": "平衡",
-        "count": 5929
+        "count": 5926
       },
       {
         "keyword": "画面",
-        "count": 4465
+        "count": 4457
       },
       {
         "keyword": "操作",
-        "count": 3944
+        "count": 3942
       },
       {
         "keyword": "手感",
-        "count": 3759
+        "count": 3756
       },
       {
         "keyword": "充值",
-        "count": 3210
+        "count": 3204
       },
       {
         "keyword": "天赋",
-        "count": 2942
+        "count": 2940
       },
       {
         "keyword": "职业",
-        "count": 2306
+        "count": 2304
       },
       {
         "keyword": "网络",
@@ -195,7 +195,7 @@
       },
       {
         "keyword": "卡顿",
-        "count": 1176
+        "count": 1174
       },
       {
         "keyword": "玩法",
@@ -213,12 +213,12 @@
     "topIssues": [
       {
         "issue": "综合体验",
-        "count": 13154,
+        "count": 13192,
         "severity": "critical"
       },
       {
         "issue": "游戏平衡",
-        "count": 6216,
+        "count": 6211,
         "severity": "high"
       },
       {
